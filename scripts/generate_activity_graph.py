@@ -87,7 +87,7 @@ def render(calendar: dict) -> str:
         x = left + wi * (cell + gap)
         for day in week["contributionDays"]:
             date = dt.date.fromisoformat(day["date"])
-            y = top + date.weekday() * (cell + gap)
+            y = top + ((date.weekday() + 1) % 7) * (cell + gap)
             count = day["contributionCount"]
             color = colors[level(count)]
             title = xml.escape(f"{count} contributions on {date.isoformat()}")
@@ -102,7 +102,7 @@ def render(calendar: dict) -> str:
                         f'<text x="{x}" y="36" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="10">{date.strftime("%b")}</text>'
                     )
 
-    for weekday, label in [(0, "Mon"), (2, "Wed"), (4, "Fri")]:
+    for weekday, label in [(0, "Sun"), (2, "Tue"), (4, "Thu")]:
         y = top + weekday * (cell + gap) + 9
         parts.append(f'<text x="4" y="{y}" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="9">{label}</text>')
 
