@@ -34,7 +34,7 @@ A lightweight blog project exploring a local-first content workflow.
 
 ## GitHub activity
 
-[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=BrainEno&theme=github-compact&hide_border=true)](https://github.com/BrainEno)
+[![GitHub activity graph](assets/github-activity.svg)](https://github.com/BrainEno)
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=BrainEno&show_icons=true&include_all_commits=true&hide_title=true&hide_border=true)](https://github.com/BrainEno)
+*Contribution activity over the last 12 months. Automatically refreshed on pushes and once daily.*
 
