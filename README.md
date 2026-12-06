@@ -36,5 +36,5 @@ A lightweight blog project exploring a local-first content workflow.
 
 [![GitHub activity graph](assets/github-activity.svg)](https://github.com/BrainEno)
 
-*Contribution activity over the last 12 months. Automatically refreshed on pushes and once daily.*
+*Contribution activity over the last 12 months. Automatically refreshed on profile-repository pushes and hourly across all repositories.*
 
