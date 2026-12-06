@@ -2,62 +2,39 @@
 
 # BrainEno
 
-**Vibe coder · Independent software builder**
-
-Turning ideas into useful software with AI-assisted development.
-
-[Projects](#selected-projects) · [Focus](#what-im-interested-in) · [Tools](#tools-i-use)
+[Portfolio](https://BrainEno.github.io) · [GitHub](https://github.com/BrainEno)
 
 </div>
 
 ---
 
-I enjoy taking rough ideas from prototype to working product. I use AI-assisted development to move quickly, while staying hands-on with architecture, debugging, testing, and product decisions.
+I build small tools and applications around problems I run into in everyday work. A few examples:
 
-My current work spans local-first applications, AI-assisted document and audio workflows, and web platforms.
+## Projects
 
-## Selected projects
+### [LyricForge KTV](https://github.com/BrainEno/lyric-forge-ktv)
+A local-first music player and lyric workspace. I started it after running into lesser-known songs that had no usable lyrics, and wanted a way to transcribe, align, edit, and sing along to them.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/BrainEno/ScribeForge">ScribeForge</a></h3>
-      <p>Local-first scanned-document processing with multi-engine OCR, page-level evidence, human review, and EPUB/DOCX export.</p>
-      <sub>Python · Flutter · OCR · Human-in-the-loop systems</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/BrainEno/lyric-forge-ktv">LyricForge KTV</a></h3>
-      <p>A local music player and lyric workspace with transcription, alignment, and private desktop-to-mobile media sharing.</p>
-      <sub>Flutter · Dart · Local ASR · Audio workflows</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/BrainEno/no-wave">no-wave</a></h3>
-      <p>A REST-first content platform with modular backend boundaries, server-rendered pages, and portable persistence.</p>
-      <sub>TypeScript · Node.js · REST · SQLite · PostgreSQL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/BrainEno/red-room-archive">Red Room Archive</a></h3>
-      <p>An immersive, bilingual digital archive with a Notion-backed content workflow and flexible web delivery.</p>
-      <sub>Astro · TypeScript · Three.js · GSAP</sub>
-    </td>
-  </tr>
-</table>
+**Flutter · Dart · Whisper · Qwen3-ASR**
 
-## What I’m interested in
+### [ScribeForge](https://github.com/BrainEno/ScribeForge)
+A scanned-document workflow for turning PDFs into readable, reflowable EPUBs. It grew out of my own need to convert scanned reading material into formats that are more comfortable to read, with OCR evidence and human review along the way.
 
-- **Local-first software** — privacy, ownership, and dependable offline workflows.
-- **Applied AI** — useful integrations of OCR, ASR, and language models.
-- **Product engineering** — fast iteration without losing maintainability.
-- **System design** — clear boundaries, portable infrastructure, and reliable data flows.
+**Python · Flutter · OCR · EPUB 3**
 
-## Tools I use
+### [no-wave](https://github.com/BrainEno/no-wave)
+A modular content platform with a REST-first backend and portable persistence.
 
-TypeScript · Python · Dart · Flutter · Node.js · SQLite · PostgreSQL · Local AI
+**TypeScript · Node.js · SQLite · PostgreSQL**
 
----
+### [flutter-blog](https://github.com/BrainEno/flutter-blog)
+A lightweight blog project exploring a local-first content workflow.
 
-<div align="center">
-  <sub>Build, test, learn, repeat.</sub>
-</div>
+**Flutter · Dart**
+
+## GitHub activity
+
+[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=BrainEno&theme=github-compact&hide_border=true)](https://github.com/BrainEno)
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=BrainEno&show_icons=true&include_all_commits=true&hide_title=true&hide_border=true)](https://github.com/BrainEno)
+
