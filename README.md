@@ -111,7 +111,7 @@ I build small, local-first tools and applications around problems I run into in 
 
 ### Featured Projects
 
-#### [LyricForge KTV](https://github.com/BrainEno/lyric-forge-ktv)
+#### [Elysium Player](https://github.com/BrainEno/ElysiumPlayer)
 
 A local-first music player and lyric workspace. Started after running into lesser-known songs that had no usable lyrics—supporting local playback, transcription, alignment, manual editing, and desktop-to-mobile Media Hub pairing.
 
@@ -247,7 +247,7 @@ Local-first Flutter mobile client (iOS / Android) for the [no-wave](https://gith
 
 ### 精选项目
 
-#### [LyricForge KTV](https://github.com/BrainEno/lyric-forge-ktv)
+#### [Elysium Player](https://github.com/BrainEno/ElysiumPlayer)
 
 本地优先的音乐播放器、歌词工作台与 KTV 制作工具。最初为了给缺乏现成歌词的小众歌曲提供转写、对齐、人工校对与跟唱能力，支持本地音频库、桌面端录音混音及局域网 / Tailscale 跨设备 Media Hub 配对播放。
 
