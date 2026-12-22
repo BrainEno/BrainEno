@@ -10,6 +10,8 @@
 <p>
   <a href="https://BrainEno.github.io">Portfolio</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://sureshot-arch.netlify.app/">SureShot Archive</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/BrainEno">GitHub</a>
 </p>
 
@@ -57,6 +59,33 @@ I build small, local-first tools and applications around problems I run into in 
 ![Qwen3-ASR](https://img.shields.io/badge/Qwen3--ASR-615CED?style=flat-square)
 ![OCR](https://img.shields.io/badge/OCR-4B5563?style=flat-square)
 ![EPUB 3](https://img.shields.io/badge/EPUB_3-334155?style=flat-square)
+
+<br />
+
+### Selected Live Site
+
+<table>
+  <tr>
+    <td width="340" valign="top">
+      <a href="https://sureshot-arch.netlify.app/">
+        <img src="https://sureshot-arch.netlify.app/og/card.jpg" alt="SureShot Archive preview" width="320" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://sureshot-arch.netlify.app/">SureShot Archive ↗</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Live-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Live on Netlify" />
+        <img src="https://img.shields.io/badge/Source-Private-4B5563?style=flat-square&logo=github&logoColor=white" alt="Private Source" />
+      </p>
+      <p>A bilingual (EN / 中文) digital archive for fiction, poetry, and other writings—featuring WebGL visuals, saved reading progress, and RSS / Atom / JSON feeds.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
+        <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
+        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -145,6 +174,33 @@ A lightweight blog project exploring a local-first content workflow.
 ![Qwen3-ASR](https://img.shields.io/badge/Qwen3--ASR-615CED?style=flat-square)
 ![OCR](https://img.shields.io/badge/OCR-4B5563?style=flat-square)
 ![EPUB 3](https://img.shields.io/badge/EPUB_3-334155?style=flat-square)
+
+<br />
+
+### 线上网站精选
+
+<table>
+  <tr>
+    <td width="340" valign="top">
+      <a href="https://sureshot-arch.netlify.app/">
+        <img src="https://sureshot-arch.netlify.app/og/card.jpg" alt="SureShot Archive preview" width="320" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://sureshot-arch.netlify.app/">SureShot Archive ↗</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Live-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Live on Netlify" />
+        <img src="https://img.shields.io/badge/Source-Private-4B5563?style=flat-square&logo=github&logoColor=white" alt="Private Source" />
+      </p>
+      <p>中英双语（EN / 中文）个人作品与数字档案站，收录小说、诗歌及其他写作；集成 WebGL 视觉效果、本地阅读进度保存以及 RSS / Atom / JSON Feed 订阅。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
+        <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
+        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
