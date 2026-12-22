@@ -88,7 +88,7 @@ I build small, local-first tools and applications around problems I run into in 
   <tr>
     <td width="340" align="center" valign="middle">
       <a href="https://BrainEno.github.io">
-        <img src="https://braineno.github.io/images/opt/headline-1086.2358d60f.webp" alt="BrainEno Portfolio preview" width="180" />
+        <img src="assets/portfolio-preview.png" alt="BrainEno Portfolio preview" width="320" />
       </a>
     </td>
     <td valign="middle">
@@ -223,7 +223,7 @@ A lightweight blog project exploring a local-first content workflow.
   <tr>
     <td width="340" align="center" valign="middle">
       <a href="https://BrainEno.github.io">
-        <img src="https://braineno.github.io/images/opt/headline-1086.2358d60f.webp" alt="BrainEno Portfolio preview" width="180" />
+        <img src="assets/portfolio-preview.png" alt="BrainEno Portfolio preview" width="320" />
       </a>
     </td>
     <td valign="middle">
