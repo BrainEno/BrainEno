@@ -62,11 +62,11 @@ I build small, local-first tools and applications around problems I run into in 
 
 <br />
 
-### Selected Live Site
+### Selected Live Sites
 
 <table>
   <tr>
-    <td width="340" valign="top">
+    <td width="340" align="center" valign="middle">
       <a href="https://sureshot-arch.netlify.app/">
         <img src="https://sureshot-arch.netlify.app/og/card.jpg" alt="SureShot Archive preview" width="320" />
       </a>
@@ -82,6 +82,26 @@ I build small, local-first tools and applications around problems I run into in 
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
         <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
         <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="340" align="center" valign="middle">
+      <a href="https://BrainEno.github.io">
+        <img src="https://braineno.github.io/images/opt/headline-1086.2358d60f.webp" alt="BrainEno Portfolio preview" width="180" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://BrainEno.github.io">BrainEno Portfolio ↗</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Live-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="Live on GitHub Pages" />
+      </p>
+      <p>Personal portfolio website showcasing selected engineering and interface design work—built with editorial typography, scroll choreography, and lightweight WebGL scenes.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
       </p>
     </td>
   </tr>
@@ -181,7 +201,7 @@ A lightweight blog project exploring a local-first content workflow.
 
 <table>
   <tr>
-    <td width="340" valign="top">
+    <td width="340" align="center" valign="middle">
       <a href="https://sureshot-arch.netlify.app/">
         <img src="https://sureshot-arch.netlify.app/og/card.jpg" alt="SureShot Archive preview" width="320" />
       </a>
@@ -197,6 +217,26 @@ A lightweight blog project exploring a local-first content workflow.
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
         <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
         <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="340" align="center" valign="middle">
+      <a href="https://BrainEno.github.io">
+        <img src="https://braineno.github.io/images/opt/headline-1086.2358d60f.webp" alt="BrainEno Portfolio preview" width="180" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://BrainEno.github.io">BrainEno Portfolio ↗</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Live-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="Live on GitHub Pages" />
+      </p>
+      <p>个人作品集网站，集中展示工程实现与界面设计作品；采用编辑式排版、滚动动效编排与轻量化 WebGL 场景。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
       </p>
     </td>
   </tr>
