@@ -1,40 +1,211 @@
+<a id="top"></a>
+
 <div align="center">
 
 # BrainEno
 
-[Portfolio](https://BrainEno.github.io) · [GitHub](https://github.com/BrainEno)
+**Local-first tools, workflows, and everyday software.**  
+**面向日常工作流的本地优先工具与软件实践。**
+
+<p>
+  <a href="https://BrainEno.github.io">Portfolio</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/BrainEno">GitHub</a>
+</p>
+
+<p>
+  <a href="#english"><b>English</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#zh-cn"><b>简体中文</b></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/github/followers/BrainEno?style=flat-square&logo=github&label=Followers&color=181717" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/BrainEno?style=flat-square&logo=github&label=Stars&color=181717" alt="GitHub Stars" />
+</p>
 
 </div>
 
 ---
 
-I build small tools and applications around problems I run into in everyday work. A few examples:
+<a id="english"></a>
 
-## Projects
+## English
 
-### [LyricForge KTV](https://github.com/BrainEno/lyric-forge-ktv)
-A local-first music player and lyric workspace. I started it after running into lesser-known songs that had no usable lyrics, and wanted a way to transcribe, align, edit, and sing along to them.
+I build small, local-first tools and applications around problems I run into in everyday reading, listening, and work.
 
-**Flutter · Dart · Whisper · Qwen3-ASR**
+<br />
 
-### [ScribeForge](https://github.com/BrainEno/ScribeForge)
-A scanned-document workflow for turning PDFs into readable, reflowable EPUBs. It grew out of my own need to convert scanned reading material into formats that are more comfortable to read, with OCR evidence and human review along the way.
+### Tech Stack
 
-**Python · Flutter · OCR · EPUB 3**
+**Languages & Frameworks**
 
-### [no-wave](https://github.com/BrainEno/no-wave)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**Data & Media**
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper.cpp-412991?style=flat-square&logo=openai&logoColor=white)
+![Qwen3-ASR](https://img.shields.io/badge/Qwen3--ASR-615CED?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR-4B5563?style=flat-square)
+![EPUB 3](https://img.shields.io/badge/EPUB_3-334155?style=flat-square)
+
+<br />
+
+### Featured Projects
+
+#### [LyricForge KTV](https://github.com/BrainEno/lyric-forge-ktv)
+
+A local-first music player and lyric workspace. Started after running into lesser-known songs that had no usable lyrics—supporting local playback, transcription, alignment, manual editing, and desktop-to-mobile Media Hub pairing.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
+![Qwen3-ASR](https://img.shields.io/badge/Qwen3--ASR-615CED?style=flat-square)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+
+<br />
+
+#### [ScribeForge](https://github.com/BrainEno/ScribeForge)
+
+A scanned-document workflow for turning PDFs into readable, reflowable EPUB 3 books. Built for more comfortable reading with OCR evidence and human review along the way.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![OCR](https://img.shields.io/badge/OCR-4B5563?style=flat-square)
+![EPUB 3](https://img.shields.io/badge/EPUB_3-334155?style=flat-square)
+
+<br />
+
+#### [no-wave](https://github.com/BrainEno/no-wave)
+
 A modular content platform with a REST-first backend and portable persistence.
 
-**TypeScript · Node.js · SQLite · PostgreSQL**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-### [flutter-blog](https://github.com/BrainEno/flutter-blog)
+<br />
+
+#### [flutter-blog](https://github.com/BrainEno/flutter-blog)
+
 A lightweight blog project exploring a local-first content workflow.
 
-**Flutter · Dart**
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-## GitHub activity
+<br />
+
+### More Public Repositories
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [douban-books-movies-music-exporter](https://github.com/BrainEno/douban-books-movies-music-exporter) | Userscript for batch exporting Douban book, movie, and music catalogs. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| [win7-book-management](https://github.com/BrainEno/win7-book-management) | Desktop book management utility built for Windows. | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+
+<p align="right"><sub><a href="#top">↑ Back to top</a></sub></p>
+
+---
+
+<a id="zh-cn"></a>
+
+## 简体中文
+
+围绕日常阅读、听歌与工作流中的实际问题，构建轻量、可靠、本地优先（Local-first）的工具与应用。
+
+<br />
+
+### 核心技术栈
+
+**语言与框架**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**数据与音视频 / 文档处理**
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper.cpp-412991?style=flat-square&logo=openai&logoColor=white)
+![Qwen3-ASR](https://img.shields.io/badge/Qwen3--ASR-615CED?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR-4B5563?style=flat-square)
+![EPUB 3](https://img.shields.io/badge/EPUB_3-334155?style=flat-square)
+
+<br />
+
+### 精选项目
+
+#### [LyricForge KTV](https://github.com/BrainEno/lyric-forge-ktv)
+
+本地优先的音乐播放器、歌词工作台与 KTV 制作工具。最初为了给缺乏现成歌词的小众歌曲提供转写、对齐、人工校对与跟唱能力，支持本地音频库、桌面端录音混音及局域网 / Tailscale 跨设备 Media Hub 配对播放。
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
+![Qwen3-ASR](https://img.shields.io/badge/Qwen3--ASR-615CED?style=flat-square)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+
+<br />
+
+#### [ScribeForge](https://github.com/BrainEno/ScribeForge)
+
+面向扫描版文档的处理工作流，将 PDF 转换为可重排、更适合阅读的 EPUB 3 电子书。过程中保留 OCR 证据链与人工审校环节，兼顾转换效率与排版可读性。
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![OCR](https://img.shields.io/badge/OCR-4B5563?style=flat-square)
+![EPUB 3](https://img.shields.io/badge/EPUB_3-334155?style=flat-square)
+
+<br />
+
+#### [no-wave](https://github.com/BrainEno/no-wave)
+
+模块化内容平台，采用 REST 优先的后端设计与可迁移的持久化方案。
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+<br />
+
+#### [flutter-blog](https://github.com/BrainEno/flutter-blog)
+
+探索本地优先内容工作流的轻量级博客应用。
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+<br />
+
+### 其他公开仓库
+
+| 项目 | 简介 | 技术栈 |
+| :--- | :--- | :--- |
+| [douban-books-movies-music-exporter](https://github.com/BrainEno/douban-books-movies-music-exporter) | 用于批量导出豆瓣书籍、电影、音乐目录的油猴脚本（Userscript）。 | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| [win7-book-management](https://github.com/BrainEno/win7-book-management) | 面向 Windows 平台的桌面端图书管理工具。 | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+
+<p align="right"><sub><a href="#top">↑ 返回顶部</a></sub></p>
+
+---
+
+## GitHub Activity
 
 [![GitHub activity graph](assets/github-activity.svg)](https://github.com/BrainEno)
 
 *Contribution activity over the last 12 months. Automatically refreshed on profile-repository pushes and hourly across all repositories.*
-
