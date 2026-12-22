@@ -145,12 +145,13 @@ A modular content platform with a REST-first backend and portable persistence.
 
 <br />
 
-#### [flutter-blog](https://github.com/BrainEno/flutter-blog)
+#### [nowave-mobile](https://github.com/BrainEno/nowave-mobile)
 
-A lightweight blog project exploring a local-first content workflow.
+Local-first Flutter mobile client (iOS / Android) for the [no-wave](https://github.com/BrainEno/no-wave) reading and publishing platform—featuring SQLite offline caching, standalone local library writing, Markdown editing, and Notion bundle import/export.
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 <br />
 
@@ -159,7 +160,7 @@ A lightweight blog project exploring a local-first content workflow.
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [douban-books-movies-music-exporter](https://github.com/BrainEno/douban-books-movies-music-exporter) | Userscript for batch exporting Douban book, movie, and music catalogs. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| [win7-book-management](https://github.com/BrainEno/win7-book-management) | Desktop book management utility built for Windows. | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| [book-desk](https://github.com/BrainEno/book-desk) | Offline-first bookstore inventory, POS, and backup desktop app for Windows 7 SP1+. | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
 
 <p align="right"><sub><a href="#top">↑ Back to top</a></sub></p>
 
@@ -280,12 +281,13 @@ A lightweight blog project exploring a local-first content workflow.
 
 <br />
 
-#### [flutter-blog](https://github.com/BrainEno/flutter-blog)
+#### [nowave-mobile](https://github.com/BrainEno/nowave-mobile)
 
-探索本地优先内容工作流的轻量级博客应用。
+[no-wave](https://github.com/BrainEno/no-wave) 阅读与发布平台的 Flutter 移动端客户端（iOS / Android），支持 SQLite 离线缓存阅读、本机独立写作库、Markdown 编辑与 Notion bundle 导入导出。
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 <br />
 
@@ -294,7 +296,7 @@ A lightweight blog project exploring a local-first content workflow.
 | 项目 | 简介 | 技术栈 |
 | :--- | :--- | :--- |
 | [douban-books-movies-music-exporter](https://github.com/BrainEno/douban-books-movies-music-exporter) | 用于批量导出豆瓣书籍、电影、音乐目录的油猴脚本（Userscript）。 | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| [win7-book-management](https://github.com/BrainEno/win7-book-management) | 面向 Windows 平台的桌面端图书管理工具。 | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| [book-desk](https://github.com/BrainEno/book-desk) | 面向小书店的完全离线进销存、收银与备份桌面软件（支持 Windows 7 SP1+）。 | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
 
 <p align="right"><sub><a href="#top">↑ 返回顶部</a></sub></p>
 
