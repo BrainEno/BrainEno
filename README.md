@@ -12,6 +12,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://sureshot-arch.netlify.app/">SureShot Archive</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://lynch-match.netlify.app">The Red Room Link</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/BrainEno">GitHub</a>
 </p>
 
@@ -102,6 +104,27 @@ I build small, local-first tools and applications around problems I run into in 
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
         <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="340" align="center" valign="middle">
+      <a href="https://lynch-match.netlify.app">
+        <img src="assets/lynch-match-preview.png" alt="The Red Room Link preview" width="320" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://lynch-match.netlify.app">The Red Room Link ↗</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Live-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Live on Netlify" />
+        <a href="https://github.com/BrainEno/lynch-match"><img src="https://img.shields.io/badge/Source-lynch--match-181717?style=flat-square&logo=github&logoColor=white" alt="Source on GitHub" /></a>
+      </p>
+      <p>A David Lynch-inspired Red Room puzzle &amp; character game suite (Link, Dossier, Memory, Quiz) — Web PWA, Desktop &amp; Mobile via Tauri 2.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri" />
+        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
       </p>
     </td>
   </tr>
@@ -238,6 +261,27 @@ Local-first Flutter mobile client (iOS / Android) for the [no-wave](https://gith
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
         <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="340" align="center" valign="middle">
+      <a href="https://lynch-match.netlify.app">
+        <img src="assets/lynch-match-preview.png" alt="红房间连连看预览" width="320" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://lynch-match.netlify.app">红房间连连看 · The Red Room Link ↗</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Live-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Live on Netlify" />
+        <a href="https://github.com/BrainEno/lynch-match"><img src="https://img.shields.io/badge/Source-lynch--match-181717?style=flat-square&logo=github&logoColor=white" alt="Source on GitHub" /></a>
+      </p>
+      <p>以大卫·林奇作品与《双峰》红房间氛围为灵感的角色主题小游戏合集（连连看、档案指认、翻牌记忆、推理测验），支持 Web PWA 离线游玩以及基于 Tauri 2 的桌面端与移动端。</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri" />
+        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
       </p>
     </td>
   </tr>
